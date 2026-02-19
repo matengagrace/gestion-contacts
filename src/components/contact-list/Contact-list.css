@@ -1,0 +1,34 @@
+.contact-form{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    margin-top: 1%;
+}
+.list-container{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 100%;
+   padding-bottom: 20px;
+   border-radius: 10px;
+}
+
+.list-container h2{
+    font-size: 30px;
+    color: black;
+    margin-bottom: 30px;
+}
+
+.content{
+    width: 70%;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    gap: 30px;
+    
+}

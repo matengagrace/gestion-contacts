@@ -1,0 +1,75 @@
+.about{
+   background-color: rgb(137, 43, 226);
+    width: 100%;
+    height: 98vh;
+}
+
+.about_content{
+    width: 90%;
+    height: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns:350px 1fr 200px;
+    align-items: center;
+    justify-content: space-between;
+}
+.about_content div{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about_me img{
+    width: 100%;
+}
+
+.presentation {
+    gap: 20px;
+    padding: 0 0 0 30px;
+
+}
+
+.presentation h1{
+    font-size: 40px;
+}
+.presentation h2, .presentation span{
+    font-size: 30px;
+}
+
+.presentation p{
+    font-size: 20px;
+}
+
+.its_me,h2 span {
+    font-weight: bold;
+    color: #F86F03;
+}
+
+#download_CV{
+    width: 150px;
+}
+
+.social{
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social img:hover{
+    background: #F86F03;
+    transition: 1s;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ligne{
+    width: 5px;
+    max-height: 120px;
+    background-color: #F86F03;
+    box-shadow: 0 0  5px 2px rgba(219, 186, 250, 0.707);
+    border: none;
+}
